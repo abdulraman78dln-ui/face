@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PhotoMotion AI</string>
+    <string name="firebase_ai_notice">Sample preview mode — Gemini AI video &amp; prompt features require Firebase.</string>
+    <string name="firebase_auth_notice">Local mode — Cloud sync &amp; Google Sign-In require Firebase.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_credits">Credits</string>
+    <string name="nav_profile">Profile</string>
+    <string name="upload_photo">Upload Photo</string>
+    <string name="generate_video">Generate Video</string>
+    <string name="supported_formats">Supports JPG, JPEG, PNG, and WEBP</string>
+    <string name="cd_hero_banner">PhotoMotion AI studio hero artwork</string>
+    <string name="cd_selected_photo">Selected source photo preview</string>
+    <string name="cd_video_preview">Animated motion video preview</string>
+</resources>

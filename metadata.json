@@ -1,0 +1,6 @@
+{
+  "name": "PhotoMotion AI",
+  "description": "AI-powered photo to video maker with smart motion direction, frame synthesis, credits, cloud gallery, and admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
